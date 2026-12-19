@@ -1,0 +1,55 @@
+{
+  "org": "floo-org",
+  "app": "burst-bench",
+  "size": "small",
+  "keep_warm_s": 0,
+  "steps": {
+    "plain": {
+      "wall_s": 0.85,
+      "rc": 0,
+      "pwd": "/",
+      "PP_MODE": "sandbox-level",
+      "PP_REGION": "desk",
+      "PP_STEP": null
+    },
+    "override": {
+      "wall_s": 0.662,
+      "rc": 0,
+      "pwd": "/pp-sub",
+      "PP_MODE": "exec-level",
+      "PP_REGION": "desk",
+      "PP_STEP": "only-here"
+    },
+    "after": {
+      "wall_s": 0.458,
+      "rc": 0,
+      "marker": "from step 2",
+      "pwd": "/",
+      "PP_MODE": "sandbox-level",
+      "PP_REGION": "desk",
+      "PP_STEP": null
+    },
+    "empty": {
+      "wall_s": 0.619,
+      "rc": 0,
+      "pwd": "/",
+      "PP_MODE": "",
+      "PP_REGION": "desk",
+      "PP_STEP": null
+    }
+  },
+  "create_wall_s": 0.498,
+  "list_check": {
+    "wall_s": 0.984,
+    "rc": 0,
+    "count": 1,
+    "contains_PP_MODE": false,
+    "contains_sandbox_level_value": false,
+    "contains_exec_level_value": false
+  },
+  "terminate_wall_s": 0.532,
+  "terminate_rc": 0,
+  "final_list_count": 0,
+  "exec_wall_total_s": 2.589,
+  "modeled_cost_usd": 3.8e-05
+}
